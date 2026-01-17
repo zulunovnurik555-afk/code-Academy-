@@ -1,0 +1,13 @@
+.container p {
+    max-width: 900px;
+    color: var(--muted);
+}
+
+.card {
+    text-align: center;
+}
+
+.card strong {
+    display: block;
+    margin-bottom: 5px;
+}
